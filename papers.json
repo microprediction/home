@@ -1578,6 +1578,16 @@
       "title": "Selected Essays",
       "papers": [
         {
+          "title": "Nassim Taleb on Autism",
+          "venue": "December 2026",
+          "links": [
+            {
+              "label": "Essay",
+              "url": "./essays/taleb-on-autism.html"
+            }
+          ]
+        },
+        {
           "title": "Remind Me Again Why Large Language Models Can’t Think",
           "venue": "Medium, 2023",
           "links": [
