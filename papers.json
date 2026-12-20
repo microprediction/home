@@ -1578,6 +1578,21 @@
       "title": "Selected Essays",
       "papers": [
         {
+          "title": "One Proof, Two Verdicts",
+          "venue": "December 2026",
+          "note": true,
+          "links": [
+            {
+              "label": "Essay",
+              "url": "./essays/one-proof-two-verdicts.html"
+            },
+            {
+              "label": "Lean",
+              "url": "./essays/ProofVerdicts.lean"
+            }
+          ]
+        },
+        {
           "title": "Nassim Taleb on Autism",
           "venue": "December 2026",
           "links": [

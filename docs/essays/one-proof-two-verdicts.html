@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One Proof, Two Verdicts</title>
+  <meta name="description" content="Which standards for human and computer proofs can hold together? Two short impossibility proofs and a count of the unavoidable dissent.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../academic.css">
+  <style>
+    main { max-width: 750px; }
+    nav, footer { font-size: .92rem; color: var(--muted); }
+    footer { margin-top: 2em; border-top: 1px solid var(--rule); }
+    article a, footer a { text-decoration: underline; text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+<main>
+  <nav><a href="../#selected-essays">← Selected Essays</a></nav>
+  <article>
+    <h1>One Proof, Two Verdicts</h1>
+    <p>Ronald Graham paid $100 when a computer proved that every red-blue coloring of the
+      integers from 1 to 7,825 contains a monochromatic Pythagorean triple. Stop at 7,824
+      and you can avoid one. The verified derivation ran to nearly 200 terabytes. Coauthor
+      Oliver Kullmann still wanted to know what made 7,825 special.
+      <a href="https://arxiv.org/abs/1605.00723">The proof</a> ·
+      <a href="https://www.cs.utexas.edu/news/2016/marijn-heule-uses-texas-stampede-supercomputer-crack-200-terabyte-math-proof">The prize and Kullmann’s account</a></p>
+
+    <p>Pierre Deligne said in 1993, “I don’t believe in a proof done by a computer.”
+      William Thurston saw in the controversy over Appel and Haken’s four-color theorem a desire
+      to understand a proof people already believed. His question was “How do mathematicians advance human
+      understanding of mathematics?”
+      <a href="https://doi.org/10.1038/scientificamerican1093-92">Deligne’s interview</a> ·
+      <a href="https://arxiv.org/abs/math/9404236">Thurston’s essay</a></p>
+
+    <p><strong>Who found it?</strong> McCune’s program EQP proved the Robbins conjecture in 1996.
+      If you would accept the identical derivation from a human, and authorship leaves its
+      validity unchanged, you must accept it from EQP. A blanket machine veto contradicts
+      those two premises.
+      <a href="https://www.cs.unm.edu/~veroff/mccune/papers/robbins/">McCune’s account</a></p>
+
+    <p><strong>What did it achieve?</strong> Fix an audience and a question about why a result holds.
+      Write <i>C</i> for the arguments certifying the result and <i>E</i> for those answering
+      that question for the audience. One rule can accept every certificate and require an
+      explanation in every case it accepts if and only if <i>C</i> ⊆ <i>E</i>.</p>
+
+    <p><em>Proof.</em> The acceptance set <i>A</i> must satisfy
+      <i>C</i> ⊆ <i>A</i> ⊆ <i>E</i>. Conversely, take <i>A</i> = <i>C</i> if <i>C</i> ⊆ <i>E</i>.
+      On Kullmann’s account the prizewinning derivation lies in <i>C</i> ∖ <i>E</i>. ∎</p>
+
+    <p>Referees split on human arguments too. In 2013, 29 mathematicians accepted a calculus argument
+      that passed a limit through an integral. Eighty rejected the same text. When shown the objection
+      to that interchange, only one of the 29 judged it fatal. Accept the text and you contradict
+      80 original judgments. Reject it and you contradict 29. In a separate study of 94
+      mathematicians, Weber and Czocher found broad agreement on textbook arguments and a split
+      on a computer-assisted one.
+      <a href="https://doi.org/10.1111/tops.12019">Inglis et al., §§5.1, 5.4</a> ·
+      <a href="https://doi.org/10.1080/14794802.2019.1585936">Weber and Czocher</a></p>
+
+    <p>No single verdict preserves all those judgments. In 2026 the Advisory Group on Mathematics
+      and Artificial Intelligence urged labs to release significant AI results promptly and fund
+      the work of understanding them.
+      “Proved” and “understood” can have different dates.
+      <a href="https://agmai.org/general-sep29/">September recommendations, §§1–2</a></p>
+  </article>
+  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> ·
+    Check with Lean 4.8.0 using <code>lean ProofVerdicts.lean</code>.</p></footer>
+</main>
+</body>
+</html>
