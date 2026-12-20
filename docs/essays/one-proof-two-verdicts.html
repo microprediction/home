@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>One Proof, Two Verdicts</title>
-  <meta name="description" content="Which standards for human and computer proofs can hold together? Two short impossibility proofs and a count of the unavoidable dissent.">
+  <title>Should You Try to Prove It?</title>
+  <meta name="description" content="Four plausible rules for choosing a mathematical research problem cannot all hold when a lab can finish a proof in private.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../academic.css">
   <style>
@@ -12,59 +12,33 @@
     nav, footer { font-size: .92rem; color: var(--muted); }
     footer { margin-top: 2em; border-top: 1px solid var(--rule); }
     article a, footer a { text-decoration: underline; text-underline-offset: .15em; }
+    article li { margin-bottom: .55em; }
   </style>
 </head>
 <body>
 <main>
   <nav><a href="../#selected-essays">← Selected Essays</a></nav>
   <article>
-    <h1>One Proof, Two Verdicts</h1>
-    <p>Ronald Graham paid $100 when a computer proved that every red-blue coloring of the
-      integers from 1 to 7,825 contains a monochromatic Pythagorean triple. Stop at 7,824
-      and you can avoid one. The verified derivation ran to nearly 200 terabytes. Coauthor
-      Oliver Kullmann still wanted to know what made 7,825 special.
-      <a href="https://arxiv.org/abs/1605.00723">The proof</a> ·
-      <a href="https://www.cs.utexas.edu/news/2016/marijn-heule-uses-texas-stampede-supercomputer-crack-200-terabyte-math-proof">The prize and Kullmann’s account</a></p>
+    <h1>Should You Try to Prove It?</h1>
+    <p>A mathematician wants to spend a year finding the first proof of a conjecture. She has checked the literature and asked the experts. Everyone she asks says the problem is open. Should she go ahead?</p>
 
-    <p>Pierre Deligne said in 1993, “I don’t believe in a proof done by a computer.”
-      William Thurston saw in the controversy over Appel and Haken’s four-color theorem a desire
-      to understand a proof people already believed. His question was “How do mathematicians advance human
-      understanding of mathematics?”
-      <a href="https://doi.org/10.1038/scientificamerican1093-92">Deligne’s interview</a> ·
-      <a href="https://arxiv.org/abs/math/9404236">Thurston’s essay</a></p>
+    <h2>Four plausible axioms</h2>
+    <ol>
+      <li><strong>Discovery.</strong> If nobody has proved this worthwhile conjecture, it is reasonable for her to try.</li>
+      <li><strong>Equal standards.</strong> A correct proof of the conjecture settles the race for the first proof, whether a human or a computer found it, even before anyone can explain it.</li>
+      <li><strong>No unwitting duplication.</strong> It is wrong to devote a year solely to finding the first proof once that work has been done, even if she could not have known.</li>
+      <li><strong>Usable advice.</strong> A rule for choosing her project must give her the same answer whenever the evidence available to her is the same.</li>
+    </ol>
 
-    <p><strong>Who found it?</strong> McCune’s program EQP proved the Robbins conjecture in 1996.
-      If you would accept the identical derivation from a human, and authorship leaves its
-      validity unchanged, you must accept it from EQP. A blanket machine veto contradicts
-      those two premises.
-      <a href="https://www.cs.unm.edu/~veroff/mccune/papers/robbins/">McCune’s account</a></p>
+    <p><strong>Theorem.</strong> No rule for choosing a first-proof project satisfies all four axioms.</p>
+    <p><em>Proof.</em> Imagine two Monday mornings. On the first, nobody has found a proof. Axiom 1 permits her to begin. On the second, a lab’s computer finished a correct proof on Sunday and the lab told nobody. By axiom 2 the race is over. By axiom 3 she should decline. She sees exactly what she saw on the first Monday, so axiom 4 requires the same answer. This is a contradiction. ∎</p>
+    <p>The words “even if she could not have known” matter. A duty to check for earlier work would let her start on either Monday. A duty to avoid all duplication cannot.</p>
 
-    <p><strong>What did it achieve?</strong> Fix an audience and a question about why a result holds.
-      Write <i>C</i> for the arguments certifying the result and <i>E</i> for those answering
-      that question for the audience. One rule can accept every certificate and require an
-      explanation in every case it accepts if and only if <i>C</i> ⊆ <i>E</i>.</p>
-
-    <p><em>Proof.</em> The acceptance set <i>A</i> must satisfy
-      <i>C</i> ⊆ <i>A</i> ⊆ <i>E</i>. Conversely, take <i>A</i> = <i>C</i> if <i>C</i> ⊆ <i>E</i>.
-      On Kullmann’s account the prizewinning derivation lies in <i>C</i> ∖ <i>E</i>. ∎</p>
-
-    <p>Referees split on human arguments too. In 2013, 29 mathematicians accepted a calculus argument
-      that passed a limit through an integral. Eighty rejected the same text. When shown the objection
-      to that interchange, only one of the 29 judged it fatal. Accept the text and you contradict
-      80 original judgments. Reject it and you contradict 29. In a separate study of 94
-      mathematicians, Weber and Czocher found broad agreement on textbook arguments and a split
-      on a computer-assisted one.
-      <a href="https://doi.org/10.1111/tops.12019">Inglis et al., §§5.1, 5.4</a> ·
-      <a href="https://doi.org/10.1080/14794802.2019.1585936">Weber and Czocher</a></p>
-
-    <p>No single verdict preserves all those judgments. In 2026 the Advisory Group on Mathematics
-      and Artificial Intelligence urged labs to release significant AI results promptly and fund
-      the work of understanding them.
-      “Proved” and “understood” can have different dates.
-      <a href="https://agmai.org/general-sep29/">September recommendations, §§1–2</a></p>
+    <h2>What counts as finishing the work?</h2>
+    <p>In 1979 Tymoczko examined the traditional requirement that a person be able to check every step of a proof. The 1994 <em>QED Manifesto</em> treated a formally checked proof’s origin as irrelevant to soundness. If a checked derivation is too long for anyone to read, “accept every checked derivation” and “every accepted derivation must be human-readable” give opposite verdicts on that very derivation. <a href="https://patio.fadu.edu.uy/wp-content/uploads/2014/10/Tymoczko.pdf#page=4">Tymoczko</a> · <a href="https://www.cs.ru.nl/~freek/qed/qed.html">QED, §4</a></p>
+    <p>Thurston (1994) took human understanding as an end of mathematics. Zeilberger (2022) named mathematical knowledge as the goal and rejected understanding as an end in itself. Change the project to “give the first human explanation.” If nobody can explain the result on either Monday, a rule permitting her to start on both satisfies all four axioms. In 2026 the Advisory Group on Mathematics and Artificial Intelligence urged labs to release significant results promptly and support the work of understanding them. <a href="https://arxiv.org/abs/math/9404236">Thurston</a> · <a href="https://sites.math.rutgers.edu/~zeilberg/Opinion182.html">Zeilberger</a> · <a href="https://agmai.org/general-sep29/">2026 release recommendations</a></p>
   </article>
-  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> ·
-    Check with Lean 4.8.0 using <code>lean ProofVerdicts.lean</code>.</p></footer>
+  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> checks the English proof and shows that dropping any one of the four axioms makes the other three consistent. <a class="pdf" href="should-you-try-to-prove-it.pdf">PDF</a></p></footer>
 </main>
 </body>
 </html>
