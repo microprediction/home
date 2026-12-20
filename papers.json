@@ -1589,6 +1589,14 @@
             {
               "label": "Lean",
               "url": "./essays/ProofVerdicts.lean"
+            },
+            {
+              "label": "PDF",
+              "url": "./essays/should-you-try-to-prove-it.pdf"
+            },
+            {
+              "label": "Play Whack-a-Lemma",
+              "url": "https://pure.microprediction.org/whack-a-lemma.html"
             }
           ]
         },

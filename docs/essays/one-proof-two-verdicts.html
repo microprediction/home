@@ -4,43 +4,127 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Should You Try to Prove It?</title>
-  <meta name="description" content="Can a lab wait to publish until somebody understands its proof? Five plausible rules give incompatible answers.">
+  <meta name="description" content="A private timestamp can settle priority years later. What can it tell the mathematician choosing a problem this morning?">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../academic.css">
   <style>
-    main { max-width: 750px; }
-    nav, footer { font-size: .92rem; color: var(--muted); }
-    footer { margin-top: 2em; border-top: 1px solid var(--rule); }
-    article a, footer a { text-decoration: underline; text-underline-offset: .15em; }
-    article li { margin-bottom: .55em; }
+    main {max-width:765px;padding-top:32px}
+    article {line-height:1.52}
+    nav, .byline, .folio, .notes {font: .85rem/1.5 system-ui, sans-serif;color:#515e60}
+    nav, .folio {display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between}
+    nav {margin-bottom:32px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+    h1 {font-size:clamp(2rem,6vw,2.6rem);line-height:1.07;letter-spacing:-.03em}
+    h2 {font-size:1.45rem;line-height:1.16;border:none;margin:1.15em 0 .5em}
+    p {margin:.8em 0}
+    .lead {font-size:1.16em}
+    a {text-decoration:underline;text-underline-offset:.15em}
+    .folio {border-top:1px solid #bac9be;padding-top:9px;margin:1.6em 0;text-transform:uppercase;letter-spacing:.07em;font-size:.75rem;color:#345849}
+    .folio b {font-weight:600}
+    .folio span {display:none}
+    .byline {margin:.65em 0 1.6em}
+    table {border-collapse:collapse;width:100%;font-size:.95em;margin:1em 0;line-height:1.32}
+    th, td {padding:8px 9px;text-align:left;vertical-align:top;border-bottom:1px solid #d6dcd6}
+    th {font:600 .83em/1.4 system-ui, sans-serif;background:#e8eee8;color:#30493f}
+    td:first-child {font-weight:600}
+    td:last-child {width:51%}
+    ol {padding-left:1.45em}
+    li {margin:.4em 0;padding-left:.2em}
+    .claim {padding:.6em .9em;background:#eef2ec;border-left:3px solid #416552}
+    .eq {display:block;font-size:1.08em;text-align:center;margin:.95em auto}
+    .notes {font-size:.82rem;border-top:1px solid var(--rule);margin-top:1.5em;padding-top:.7em}
+    @media (max-width:510px){th,td{padding:6px 4px} table{font-size:.88em} td:last-child{width:45%} .eq{font-size:.93em}}
+    @page {size:letter;margin:.69in .83in .65in}
+    @media print {
+      html,body {background:white;font-family:"Liberation Serif",serif;font-size:11.8pt;print-color-adjust:exact}
+      nav {display:none}main {padding:0;margin:0;max-width:none} article{line-height:1.35}
+      section+section {break-before:page}
+      h1 {font-size:27pt}h2 {font-size:17pt;margin:.85em 0 .36em}
+      p {margin:.6em 0} table {margin:.7em 0;font-size:11.2pt} td,th{padding:5px 7px}
+      .byline,.folio,.notes,th{font-family:"Liberation Sans",sans-serif}
+      .byline {margin:.5em 0 1.15em}
+      .folio {margin:0 0 1.3em;border-top:2px solid #416552}
+      .folio span {display:inline}
+      .notes {font-size:9.6pt;line-height:1.38}
+      li {margin:.25em 0} ol{margin:.6em 0} a{color:#264d45}
+    }
   </style>
 </head>
 <body>
 <main>
-  <nav><a href="../#selected-essays">← Selected Essays</a></nav>
+  <nav aria-label="Essay links">
+    <a href="../#selected-essays">← Selected essays</a>
+    <a href="https://pure.microprediction.org/whack-a-lemma.html">Play Whack-a-Lemma</a>
+    <a href="ProofVerdicts.lean">Lean source</a>
+    <a href="should-you-try-to-prove-it.pdf">PDF</a>
+  </nav>
   <article>
-    <h1>Should You Try to Prove It?</h1>
-    <p>On Monday a mathematician must decide whether to spend a year seeking the first proof of a conjecture. On Sunday a lab’s computer found a proof. The lab can post the exact theorem and a proof anyone can check by computer. Nobody can yet explain why it works. Must the lab publish by Monday?</p>
+    <section>
+      <div class="folio"><b>Priority in mathematics</b><span>01 / 03</span></div>
+      <h1>Should You Try to Prove It?</h1>
+      <p class="byline">Peter Cotton · December 2026</p>
+      <p class="lead">On Monday you have to name your sabbatical project. On Sunday a computer proved your conjecture. Nobody has told you.</p>
+      <p>At the end of the year you post a proof. Within minutes the lab produces a copy of Sunday’s work, complete with a timestamp. It checks. You have lost a year, says the lab.</p>
+      <p>Have you? The answer depends on what you put on the form.</p>
 
-    <h2>Five proposed axioms</h2>
-    <ol>
-      <li><strong>Discovery.</strong> If nobody has proved this worthwhile conjecture, it is reasonable for her to try.</li>
-      <li><strong>Equal standards.</strong> A correct proof settles the race for the first proof, whether a human or a computer found it.</li>
-      <li><strong>No unwitting duplication.</strong> She should decline a project whose sole aim is to find the first proof if someone has already found one, even if she could not have known of it.</li>
-      <li><strong>Public evidence.</strong> The same evidence must give her the same advice. In this case the only way to change her evidence by Monday is a public notice identifying her conjecture and supplying a checkable proof. A preprint suffices.</li>
-      <li><strong>Understanding before publication.</strong> The lab may issue such a notice only when a mathematician can explain why the theorem holds.</li>
-    </ol>
+      <h2>Four ways to come first</h2>
+      <p>Consider a contest with four independent solutions. On day five all the records are opened. Assume we can establish the following facts, including the unusually hard one about what happened offline.</p>
+      <table>
+        <thead><tr><th>Rule</th><th>Winner</th><th>Qualifying event</th></tr></thead>
+        <tbody>
+          <tr><td>First to invent</td><td>Lab machine</td><td>Day 1. Finds a correct proof offline.</td></tr>
+          <tr><td>First timestamp</td><td>Ada</td><td>Day 2. Saves a correct proof privately. She never files a claim.</td></tr>
+          <tr><td>First to file</td><td>Ben</td><td>Day 3. Files a correct proof confidentially with the prize committee.</td></tr>
+          <tr><td>First to publish</td><td>Cleo</td><td>Day 4. Makes a correct proof public.</td></tr>
+        </tbody>
+      </table>
+      <p>Cleo actually saved a draft on day one. It had a gap. Fixing the gap on day four hardly entitles her to backdate the fix.</p>
+      <p><a href="https://paper.stream/about.html">paper.stream</a> automatically timestamps each saved version. The author need never submit anything. A reader with access to the saved version can later check whether the version that existed by a given date already contained the proof. Authorship, independent discovery and the correctness of the argument each require their own evidence.</p>
+      <p>Imagine giving Ada retrospective credit for the earliest documented solution and Cleo credit for making the result available. There is no difficulty until we insist on a single winner. The lab machine and Ben might also like a word.</p>
+      <p class="claim"><strong>Which date should govern your sabbatical?</strong> A committee in December can read a document that was unavailable to you in January. It can settle a historical question you had no way to answer when you chose the problem.</p>
+    </section>
 
-    <p><strong>Theorem.</strong> No publication policy satisfies all five axioms in this case.</p>
-    <p><em>Proof.</em> Suppose instead that the lab found nothing on Sunday. Axiom 1 would let her start. In the actual case, axioms 2 and 3 say she should decline. Without a notice, Monday looks identical to her in both cases. Axiom 4 therefore requires the lab to publish by Monday. Axiom 5 forbids it. ∎</p>
+    <section>
+      <div class="folio"><b>Should You Try to Prove It?</b><span>02 / 03</span></div>
+      <h2>What does the lab owe you by Monday?</h2>
+      <p>Return to Sunday. Compare two histories. In one the conjecture remains open. In the other the machine found a correct proof of the exact conjecture and saved it privately. The lab can post a checkable proof immediately. Nobody can yet explain why the theorem holds. You care solely about getting first-proof priority.</p>
+      <p>Here are five wishes for this particular race. The adviser must say either yes or no by Monday.</p>
+      <ol>
+        <li><strong>Encourage discovery.</strong> Say yes if this worthwhile race is still open and nobody has proved the theorem.</li>
+        <li><strong>Credit the first solver.</strong> A machine’s correct first proof earns priority on discovery, just as a human’s does.</li>
+        <li><strong>Never chase a lost prize.</strong> Say no if someone has already secured the distinction under the chosen rules, even if you couldn’t have known.</li>
+        <li><strong>Use available evidence.</strong> Give the same advice whenever the researcher sees the same evidence.</li>
+        <li><strong>Wait for understanding.</strong> Release a proof only once a human can explain why the theorem holds.</li>
+      </ol>
+      <p><strong>Assume separately</strong> that only a public proof could distinguish the histories by Monday. The private timestamp reveals nothing to you about this conjecture.</p>
+      <p class="claim"><strong>Under that assumption the five wishes are incompatible.</strong> Wish 1 requires yes in the open history. Wishes 2 and 3 require no in the other. Wish 5 prevents release, so wish 4 requires identical answers. ∎</p>
+      <p>Each wish matters. Drop 1 and always decline. Drop 2 and reserve the prize for humans. Drop 3 and let both projects proceed. Drop 4 and an omniscient adviser can say yes in just the open history. Drop 5 and the lab can post the certificate on Sunday.</p>
+      <p>The wording of 3 matters. If the mere <em>existence</em> of a proof disqualifies your project, 2 is redundant. If instead priority goes to the earliest qualifying save, Sunday’s timestamp can settle the prize just as effectively as discovery. Neither convention tells you what was saved.</p>
 
-    <p>What must be understandable? If she can tell <em>which conjecture was proved</em> and check the certificate, she can cross “find the first proof” off her list. “Explain why it is true” remains open. Alternatively, awarding priority for the <em>first published proof</em> lets her pursue that distinction, even if she repeats Sunday’s work.</p>
+      <h2>One bit will do</h2>
+      <p>Now a trusted checker reports “solved” by Monday exactly when it has verified a proof of your conjecture. All five wishes can coexist. The checker need reveal no argument. Even a tiny chance of confusing a false announcement with a true one defeats a guarantee of perfect advice.</p>
+      <p>A notice might be quite enough to make you change projects. It gives you very little to teach your students on Tuesday. The <a href="https://www.cs.ru.nl/~freek/qed/qed.html">QED Manifesto (§4)</a> separates soundness from the source of a proof. <a href="https://arxiv.org/abs/math/9404236">Thurston</a> asks how mathematics advances human understanding. Both concerns survive whichever priority rule we adopt.</p>
+    </section>
 
-    <h2>Where the positions come from</h2>
-    <p>Tymoczko (1979) examined the tradition that a person should be able to check every step. The <em>QED Manifesto</em> (1994) held that the soundness of a checked proof is independent of who produced it. Thurston (1994) identified human understanding as an end of mathematics. Zeilberger (2022) argued that the end is mathematical knowledge. <a href="https://patio.fadu.edu.uy/wp-content/uploads/2014/10/Tymoczko.pdf#page=4">Tymoczko</a> · <a href="https://www.cs.ru.nl/~freek/qed/qed.html">QED, §4</a> · <a href="https://arxiv.org/abs/math/9404236">Thurston</a> · <a href="https://sites.math.rutgers.edu/~zeilberg/Opinion182.html">Zeilberger</a></p>
-    <p>In 2026 the Advisory Group on Mathematics and Artificial Intelligence recommended releasing significant results promptly, with a precise statement and the best exposition available, then supporting the work of understanding them. This allows publication before anyone can explain the proof. <a href="https://agmai.org/general-sep29/">Release recommendations, §2.B</a></p>
+    <section>
+      <div class="folio"><b>Should You Try to Prove It?</b><span>03 / 03</span></div>
+      <h2>How much evidence is enough?</h2>
+      <p>Let <i>A</i> and <i>D</i> be the histories requiring yes and no, respectively. Let <i>s</i> record what the researcher observes. A rule based on those observations exists precisely when</p>
+      <div class="eq"><i>s</i>(<i>A</i>) ∩ <i>s</i>(<i>D</i>) = ∅.</div>
+      <p>A shared observation would require opposite answers. Conversely, say yes exactly on <i>s</i>(<i>A</i>). This establishes existence. Recognizing membership in that set could itself be a formidable research project.</p>
+      <p>I would give up wish 3 as a standard of rational conduct. We routinely take sensible bets that lose. How much does the lab’s announcement improve the bet?</p>
+      <p>Suppose the two histories are equally likely, mistakes cost the same, and there are finitely many signals. Call their distributions <i>P</i> when the problem is open and <i>Q</i> when the prize is taken. At each signal choose the more likely history. The smaller mass is the one you get wrong. Thus the least possible error is</p>
+      <div class="eq">½ ∑<sub>e</sub> min{<i>P</i>(<i>e</i>), <i>Q</i>(<i>e</i>)} = ½ (1 − TV(<i>P</i>, <i>Q</i>)),</div>
+      <p>where TV is half the sum of absolute differences. Suppose “solved” arrives for 90% of solved problems and 2% of open ones. Decline on a notice and proceed otherwise. The error rate falls from 50% to 6%. A private timestamp with identical observable distributions leaves it at 50%.</p>
+      <p>Change the prior and you may quite reasonably ignore the lab. If just one problem in a hundred is solved, 10,000 problems produce an expected 90 true notices and 198 false ones. Even after a notice the odds favor an open problem. With equal error costs you should still proceed.</p>
+      <h2>What I would put on the form</h2>
+      <p>“Find the first explanation of why the conjecture is true.” On the facts given, Sunday’s work leaves that job open. If the lab stays silent, first publication is also available.</p>
+      <p>I would record the earliest substantiated proof, credit the first public account separately, and judge Monday’s choice using Monday’s evidence. Otherwise a lab can keep a solution secret for a year and then complain that you failed to read it.</p>
+      <div class="notes">
+        <p><strong>Release practice.</strong> The Advisory Group on Mathematics and Artificial Intelligence recommends prompt release with the best exposition available, followed by work on understanding. Its December statement asks for proofs alongside announcements. These are stronger duties than the information needed to choose a project. <a href="https://agmai.org/general-sep29/">September 29, §2.B</a> · <a href="https://agmai.org/">December 15, recommendations 1 and 4</a></p>
+        <p><strong>Checks.</strong> <a href="https://web.stanford.edu/class/stats311/OldSyllabi/full_notes.pdf#page=147">Duchi, §13.3</a> gives the testing identity. <a href="https://github.com/microprediction/home/blob/main/docs/essays/ProofVerdicts.lean">Lean 4.8.0</a> checks the priority example, separation, both readings of wish 3, the notice and the finite minimum-loss formula for integer weights. <a href="https://pure.microprediction.org/whack-a-lemma.html">Play Whack-a-Lemma</a>.</p>
+      </div>
+    </section>
   </article>
-  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> checks the English proof and shows that dropping any one axiom makes the other four consistent. <a class="pdf" href="should-you-try-to-prove-it.pdf">PDF</a></p></footer>
 </main>
 </body>
 </html>
