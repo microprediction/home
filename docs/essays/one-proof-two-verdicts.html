@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Should You Try to Prove It?</title>
-  <meta name="description" content="Four plausible rules for choosing a mathematical research problem cannot all hold when a lab can finish a proof in private.">
+  <meta name="description" content="Can a lab wait to publish until somebody understands its proof? Five plausible rules give incompatible answers.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../academic.css">
   <style>
@@ -20,25 +20,27 @@
   <nav><a href="../#selected-essays">← Selected Essays</a></nav>
   <article>
     <h1>Should You Try to Prove It?</h1>
-    <p>A mathematician wants to spend a year finding the first proof of a conjecture. She has checked the literature and asked the experts. Everyone she asks says the problem is open. Should she go ahead?</p>
+    <p>On Monday a mathematician must decide whether to spend a year seeking the first proof of a conjecture. On Sunday a lab’s computer found a proof. The lab can post the exact theorem and a proof anyone can check by computer. Nobody can yet explain why it works. Must the lab publish by Monday?</p>
 
-    <h2>Four plausible axioms</h2>
+    <h2>Five proposed axioms</h2>
     <ol>
       <li><strong>Discovery.</strong> If nobody has proved this worthwhile conjecture, it is reasonable for her to try.</li>
-      <li><strong>Equal standards.</strong> A correct proof of the conjecture settles the race for the first proof, whether a human or a computer found it, even before anyone can explain it.</li>
-      <li><strong>No unwitting duplication.</strong> It is wrong to devote a year solely to finding the first proof once that work has been done, even if she could not have known.</li>
-      <li><strong>Usable advice.</strong> A rule for choosing her project must give her the same answer whenever the evidence available to her is the same.</li>
+      <li><strong>Equal standards.</strong> A correct proof settles the race for the first proof, whether a human or a computer found it.</li>
+      <li><strong>No unwitting duplication.</strong> She should decline a project whose sole aim is to find the first proof if someone has already found one, even if she could not have known of it.</li>
+      <li><strong>Public evidence.</strong> The same evidence must give her the same advice. In this case the only way to change her evidence by Monday is a public notice identifying her conjecture and supplying a checkable proof. A preprint suffices.</li>
+      <li><strong>Understanding before publication.</strong> The lab may issue such a notice only when a mathematician can explain why the theorem holds.</li>
     </ol>
 
-    <p><strong>Theorem.</strong> No rule for choosing a first-proof project satisfies all four axioms.</p>
-    <p><em>Proof.</em> Imagine two Monday mornings. On the first, nobody has found a proof. Axiom 1 permits her to begin. On the second, a lab’s computer finished a correct proof on Sunday and the lab told nobody. By axiom 2 the race is over. By axiom 3 she should decline. She sees exactly what she saw on the first Monday, so axiom 4 requires the same answer. This is a contradiction. ∎</p>
-    <p>The words “even if she could not have known” matter. A duty to check for earlier work would let her start on either Monday. A duty to avoid all duplication cannot.</p>
+    <p><strong>Theorem.</strong> No publication policy satisfies all five axioms in this case.</p>
+    <p><em>Proof.</em> Suppose instead that the lab found nothing on Sunday. Axiom 1 would let her start. In the actual case, axioms 2 and 3 say she should decline. Without a notice, Monday looks identical to her in both cases. Axiom 4 therefore requires the lab to publish by Monday. Axiom 5 forbids it. ∎</p>
 
-    <h2>What counts as finishing the work?</h2>
-    <p>In 1979 Tymoczko examined the traditional requirement that a person be able to check every step of a proof. The 1994 <em>QED Manifesto</em> treated a formally checked proof’s origin as irrelevant to soundness. If a checked derivation is too long for anyone to read, “accept every checked derivation” and “every accepted derivation must be human-readable” give opposite verdicts on that very derivation. <a href="https://patio.fadu.edu.uy/wp-content/uploads/2014/10/Tymoczko.pdf#page=4">Tymoczko</a> · <a href="https://www.cs.ru.nl/~freek/qed/qed.html">QED, §4</a></p>
-    <p>Thurston (1994) took human understanding as an end of mathematics. Zeilberger (2022) named mathematical knowledge as the goal and rejected understanding as an end in itself. Change the project to “give the first human explanation.” If nobody can explain the result on either Monday, a rule permitting her to start on both satisfies all four axioms. In 2026 the Advisory Group on Mathematics and Artificial Intelligence urged labs to release significant results promptly and support the work of understanding them. <a href="https://arxiv.org/abs/math/9404236">Thurston</a> · <a href="https://sites.math.rutgers.edu/~zeilberg/Opinion182.html">Zeilberger</a> · <a href="https://agmai.org/general-sep29/">2026 release recommendations</a></p>
+    <p>What must be understandable? If she can tell <em>which conjecture was proved</em> and check the certificate, she can cross “find the first proof” off her list. “Explain why it is true” remains open. Alternatively, awarding priority for the <em>first published proof</em> lets her pursue that distinction, even if she repeats Sunday’s work.</p>
+
+    <h2>Where the positions come from</h2>
+    <p>Tymoczko (1979) examined the tradition that a person should be able to check every step. The <em>QED Manifesto</em> (1994) held that the soundness of a checked proof is independent of who produced it. Thurston (1994) identified human understanding as an end of mathematics. Zeilberger (2022) argued that the end is mathematical knowledge. <a href="https://patio.fadu.edu.uy/wp-content/uploads/2014/10/Tymoczko.pdf#page=4">Tymoczko</a> · <a href="https://www.cs.ru.nl/~freek/qed/qed.html">QED, §4</a> · <a href="https://arxiv.org/abs/math/9404236">Thurston</a> · <a href="https://sites.math.rutgers.edu/~zeilberg/Opinion182.html">Zeilberger</a></p>
+    <p>In 2026 the Advisory Group on Mathematics and Artificial Intelligence recommended releasing significant results promptly, with a precise statement and the best exposition available, then supporting the work of understanding them. This allows publication before anyone can explain the proof. <a href="https://agmai.org/general-sep29/">Release recommendations, §2.B</a></p>
   </article>
-  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> checks the English proof and shows that dropping any one of the four axioms makes the other three consistent. <a class="pdf" href="should-you-try-to-prove-it.pdf">PDF</a></p></footer>
+  <footer><p><a href="ProofVerdicts.lean">ProofVerdicts.lean</a> checks the English proof and shows that dropping any one axiom makes the other four consistent. <a class="pdf" href="should-you-try-to-prove-it.pdf">PDF</a></p></footer>
 </main>
 </body>
 </html>

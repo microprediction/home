@@ -1,7 +1,8 @@
 /-!
 Companion to “Should You Try to Prove It?” • Lean 4.8.0 • no external imports.
 The histories differ in a discovery event, not in the truth of the theorem.
-The researcher has received no news of the discovery in either history.
+The private-proof case comes first. The publication model below lets the lab
+choose what to disclose before the researcher decides.
 -/
 namespace ProofVerdicts
 
@@ -42,13 +43,13 @@ inductive History where
   | openProblem | privateMachineProof
 
 inductive Project where
-  | firstProof | firstHumanExplanation
+  | firstProof | firstHumanExplanation | firstPublishedProof
 
 inductive Rule where
   | discovery | equalCredit | noBlindDuplication | availableEvidence
   deriving DecidableEq
 
-/-- The three decisions left free in the two histories of the note. -/
+/-- First-proof credit, and advice in the histories without and with a lab discovery. -/
 structure Policy where
   creditsMachine : Bool
   permitWhenOpen : Bool
@@ -60,7 +61,7 @@ def credits (policy : Policy) : Origin → Bool
   | .human => true
   | .machine => policy.creditsMachine
 
-/-- Neither history contains an explanation for the intended human audience. -/
+/-- Before disclosure, neither history has a published proof or a human explanation. -/
 def alreadyDone (policy : Policy) : Project → History → Bool
   | .firstProof, .privateMachineProof => credits policy .machine
   | _, _ => false
@@ -94,12 +95,97 @@ theorem eachRuleNecessary (drop keep : Rule) (different : keep ≠ drop) :
     Holds (policyDropping drop) .firstProof keep := by
   cases drop <;> cases keep <;> simp_all [Holds, policyDropping, alreadyDone, credits]
 
-/-- A human explanation is a different project. Credit the machine and let
-    the researcher undertake this project in both histories. -/
+/-- A private discovery leaves both of these projects open. -/
 theorem explanationPolicy : ∃ policy, ∀ r, Holds policy .firstHumanExplanation r := by
   refine ⟨⟨true, true, true⟩, ?_⟩
   intro r
   cases r <;> simp [Holds, alreadyDone, credits]
+
+theorem publicationPriorityPolicy : ∃ policy, ∀ r, Holds policy .firstPublishedProof r := by
+  refine ⟨⟨true, true, true⟩, ?_⟩
+  intro r
+  cases r <;> simp [Holds, alreadyDone, credits]
+
+/-! Publication before the decision. In the open history there is no filing.
+In the discovery history the lab chooses a filing. Only a statement that the
+researcher recognizes, backed by a proof she can check, changes her evidence.
+A sound proof of the intended statement is available throughout this case. -/
+inductive Filing where
+  | silence | bareClaim | certificate | explainedPaper
+  deriving DecidableEq
+
+/-- Both substantive filings identify the theorem intelligibly and supply
+    its checkable proof. The paper also explains why the theorem holds. -/
+def Filing.informs : Filing → Bool
+  | .certificate | .explainedPaper => true
+  | .silence | .bareClaim => false
+
+def Filing.available (filing : Filing) (explanationReady : Bool) : Prop :=
+  filing = .explainedPaper → explanationReady = true
+
+/-- Silence and a bare claim give the same usable evidence as the open case. -/
+def HoldsAfterFiling (p : Policy) (f : Filing) : Rule → Prop
+  | .availableEvidence => f.informs = false → Holds p .firstProof .availableEvidence
+  | r => Holds p .firstProof r
+
+theorem timelyPublication_iff (f : Filing) :
+    (∃ p, ∀ r, HoldsAfterFiling p f r) ↔ f.informs = true := by
+  constructor
+  · rintro ⟨p, h⟩
+    cases news : f.informs with
+    | true => rfl
+    | false =>
+      apply False.elim
+      apply noFirstProofPolicy
+      refine ⟨p, ?_⟩
+      intro r
+      cases r with
+      | discovery => exact h .discovery
+      | equalCredit => exact h .equalCredit
+      | noBlindDuplication => exact h .noBlindDuplication
+      | availableEvidence => exact h .availableEvidence news
+  · intro news
+    refine ⟨⟨true, true, false⟩, ?_⟩
+    intro r
+    cases r <;> simp [HoldsAfterFiling, Holds, credits, alreadyDone, news]
+
+/-- The fifth axiom governs any substantive public disclosure, including
+    a preprint. It leaves a lab free to work in private. -/
+def explainBeforePublication (f : Filing) : Prop :=
+  f.informs = true → f = .explainedPaper
+
+theorem allFive_iff_explanationReady (ready : Bool) :
+    (∃ f, f.available ready ∧ explainBeforePublication f ∧
+      ∃ p, ∀ r, HoldsAfterFiling p f r) ↔ ready = true := by
+  constructor
+  · rintro ⟨f, available, explainFirst, advice⟩
+    exact available (explainFirst ((timelyPublication_iff f).mp advice))
+  · intro h
+    refine ⟨.explainedPaper, fun _ => h, fun _ => rfl, ?_⟩
+    exact (timelyPublication_iff .explainedPaper).mpr rfl
+
+theorem noPublicationPolicyOnMonday :
+    ¬ ∃ f, f.available false ∧ explainBeforePublication f ∧
+      ∃ p, ∀ r, HoldsAfterFiling p f r := by
+  intro h
+  cases (allFive_iff_explanationReady false).mp h
+
+/-- Drop only the fifth axiom: release a checkable proof even on Monday. -/
+theorem certificateBeforeExplanation :
+    Filing.certificate.available false ∧
+      ∃ p, ∀ r, HoldsAfterFiling p .certificate r := by
+  exact ⟨by simp [Filing.available], (timelyPublication_iff .certificate).mpr rfl⟩
+
+/-- Alternatively keep the fifth axiom and drop any one research rule.
+    The four witnesses from the private-proof case all work with silence. -/
+theorem omitOneResearchRule (drop : Rule) :
+    ∃ f, f.available false ∧ explainBeforePublication f ∧
+      ∃ p, ∀ r, r ≠ drop → HoldsAfterFiling p f r := by
+  refine ⟨.silence, by simp [Filing.available], by simp [explainBeforePublication, Filing.informs],
+    policyDropping drop, ?_⟩
+  intro r different
+  have retained := eachRuleNecessary drop r different
+  cases r <;> simpa [HoldsAfterFiling, Filing.informs] using retained
 
 /-- For arbitrary histories, an evidence-based verdict exists exactly when
     the observations distinguish every required yes from every required no.
