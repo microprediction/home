@@ -4,24 +4,43 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Nassim Taleb on Autism — Peter Cotton</title>
-  <meta name="description" content="What a study of fourteen autistic people generating digits became on page 194 of The Black Swan, and what an editor could have checked in 2007." />
+  <meta name="description" content="Peter Cotton follows a footnote in The Black Swan from a string of digits to the claim that autistic people cannot comprehend uncertainty, and into the job interview." />
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../academic.css" />
   <style>
     main{max-width:750px}
-    .back,.credit,.note{font-size:.92rem;color:var(--muted)}
+    .back,.credit{font-size:.92rem;color:var(--muted)}
     .back{margin:0 0 1.8em}
     .credit{margin:.25em 0 1.8em}
     article a,aside a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
     h1{line-height:1.18}
     h2{margin:1.8em 0 .7em;font-size:1.27rem}
     blockquote{border-left:3px solid var(--rule);padding-left:1em;margin:1.2em 0;font-style:italic}
+    blockquote em{font-style:normal}
     aside{margin-top:2em;border-top:1px solid var(--rule)}
     aside h2{font-size:1.1rem;margin-top:1.25em;border:0}
+    aside h4{margin:1.5em 0 0;font-size:1rem}
     aside p,dl{font-size:.94rem}
     dt{font-weight:600;margin-top:1.15em}
     dd{margin:.2em 0 0}
-    @media(max-width:520px){main{padding:28px 19px 56px}}
+    aside summary{color:var(--link);font-size:1rem;text-decoration:underline;cursor:pointer}
+    aside summary h3{display:inline;font-size:1rem;margin:0}
+    aside summary::before{color:var(--link)}
+    aside details p{font-size:.94rem;margin:1em 0;padding:0;border:0;color:var(--ink)}
+    @media(max-width:520px){
+      main{padding:28px 19px 56px}
+    }
+    @media print{
+      html,body{color:#000;background:white;font-size:11pt}
+      main{padding:0}
+      .back,aside .return{display:none}
+      h1,h2,h3,h4,dt,summary{break-after:avoid}
+      p,dd{orphans:3;widows:3}
+      blockquote{break-inside:avoid}
+      aside summary{color:inherit;text-decoration:none}
+      aside summary::before{display:none}
+      aside details::details-content{display:block;content-visibility:visible}
+    }
   </style>
 </head>
 <body>
@@ -33,199 +52,503 @@
       <p class="credit">Peter Cotton · <time datetime="2026-12-19">December 19, 2026</time></p>
     </header>
 
-    <p>Twenty years ago today, President George W. Bush <a href="https://georgewbush-whitehouse.archives.gov/news/releases/2006/12/20061219-2.html">signed</a>
-      <a href="https://www.congress.gov/bill/109th-congress/senate-bill/843">S. 843</a>, the Combating Autism Act of 2006.
-      I have a favourite provision. Congress specified who was to sit on the Interagency Autism
-      Coordinating Committee, which would draw up a strategic plan for federal autism research.
-      In specifying the <a href="https://www.govinfo.gov/content/pkg/PLAW-109publ416/pdf/PLAW-109publ416.pdf#page=8">public membership</a>, Congress required that</p>
+    <p>Twenty years ago today, George W. Bush
+      <a href="https://georgewbush-whitehouse.archives.gov/news/releases/2006/12/20061219-2.html">signed</a>
+      the <a href="https://www.congress.gov/bill/109th-congress/senate-bill/843">Combating Autism Act</a> into law.
+      One of its aims was to <a href="https://georgewbush-whitehouse.archives.gov/news/releases/2006/12/20061219-3.html">educate
+      the American public</a> about autism.</p>
 
-    <blockquote>at least one such member shall be an individual with a diagnosis of autism spectrum disorder</blockquote>
+    <p>Exactly 119 days later, on <a href="https://www.goodreads.com/work/editions/2157806-the-black-swan">April 17, 2007</a>,
+      Random House made its contribution.</p>
 
-    <p>Just 119 days later, on April 17, 2007, Random House
-      <a href="https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/9780812973815/">published</a> Nassim Nicholas Taleb’s <cite>The Black Swan</cite>.
-      On page 194 we learn of a difficulty this committee member would encounter in assessing
-      the merits of research yet to be conducted. Autistic people, Taleb tells us,</p>
+    <p>On page 194 of his bestseller <cite>The Black Swan</cite>, Nassim Nicholas Taleb
+      informed us that autistic people, “regardless of their ‘intelligence,’ also
+      exhibit an inability to comprehend uncertainty.”</p>
 
-    <blockquote>regardless of their “intelligence,” also exhibit an inability to comprehend uncertainty.</blockquote>
+    <p>The quotation marks around <em>intelligence</em> are his.</p>
 
-    <p>The quotation marks around intelligence are his.</p>
+    <p>In twenty-five years in quantitative finance I’ve come across a few
+      quantities that are hard to estimate. Here’s one I’d particularly like
+      to get my hands on. How many times has an autistic applicant for a job
+      in risk management sat down across the desk from a man who’s just
+      read <cite>The Black Swan</cite>?</p>
 
-    <h2>Fourteen people and a string of digits</h2>
+    <p>And how many times has that cost somebody a job?</p>
 
-    <p>How would you establish such a thing? I followed the reference on page 323.
-      Taleb describes it as a study of the perception of randomness. By the time you get to
-      his bibliography, on page 357, the experiment has changed again. The paper is called
-      <a href="https://pubmed.ncbi.nlm.nih.gov/11916332/"><cite>Random Number Generation in Autism</cite></a>.</p>
+    <p>If you think I’ve made quite a jump from an ugly little aside in a
+      popular book to the hiring practices of financial institutions,
+      wait till you see what he put in the second edition.</p>
 
-    <p>Mark Williams and his colleagues asked three groups of fourteen people to produce
-      strings of digits. The autistic participants, all described by the authors as
-      “low-functioning”, repeated digits more often than either comparison group. The authors
-      suggested a possible difficulty inhibiting a response. A
-      <a href="https://pubmed.ncbi.nlm.nih.gov/16522711/">subsequent experiment</a> found differences in repetition
-      patterns in other groups of children too. I’m happy to grant the finding.</p>
+    <h2>Fourteen people and a spreadsheet</h2>
 
-    <p>Try a little experiment. Call out twenty random digits, zero through nine,
-      as fast as you can. Did you feel a slight reluctance to repeat yourself? I can
-      tell you that two successive independent uniform draws should match a tenth of the
-      time. That knowledge is of limited assistance in getting my mouth to do it.</p>
+    <p>I was curious to learn how one establishes the intellectual incapacity
+      of several million people. So I followed the reference.</p>
 
-    <p>For that matter, if I tell you only that one group repeated digits more often than
-      another, can you tell me which came closer to ten per cent?</p>
+    <p>On page 357 we find a paper by Mark Williams and colleagues called
+      <a href="https://link.springer.com/article/10.1023/A:1017904207328"><cite>Random Number Generation in Autism</cite></a>.
+      Forty-two people were asked to generate strings of digits. Fourteen were
+      autistic, all described by the authors as “low-functioning”. There were
+      fourteen people with intellectual disabilities and fourteen postgraduate
+      students in the two comparison groups.</p>
 
-    <p>Taleb has moved from generating digits to perceiving randomness to comprehending
-      uncertainty. On the way he has generalised from fourteen people selected from one
-      subgroup to the entire autistic population. I’d be reluctant
-      to make any one of those trips with a client’s money.</p>
+    <p>The autistic participants were more likely to repeat a previous digit than
+      members of either comparison group. The authors suggested they might have
+      greater difficulty inhibiting a response.</p>
 
-    <h2>Other minds</h2>
+    <p>Watch what happens to this modest finding as we work our way back through
+      Taleb’s book.</p>
 
-    <p>The rest of the paragraph on page 194 is worse. Taleb says autistic people cannot
-      put themselves in someone else’s position.</p>
+    <p>On page 357 it’s a paper about the <em>generation</em> of random numbers.
+      In the endnote on page 323 the subject has become the <em>perception</em>
+      of randomness. By page 194 we’ve established an inability to
+      <em>comprehend uncertainty</em>. Somewhere en route we also
+      established that intelligence makes no difference. I’m still looking
+      for the results for the autistic postgraduate students.</p>
 
-    <blockquote>They see others as inanimate objects, like machines, moved by explicit rules.</blockquote>
+    <p>Quite a return on fourteen observations.</p>
 
-    <p>The glossary on page 308 goes so far as to say that autism prevents people from
-      taking account of the existence of other minds. On page 209 Taleb advises scientists
-      to go to parties in case a chance remark prompts a discovery. The autistic scientist
-      gets the punchline. Send a colleague instead.</p>
+    <p>Make it fourteen million. You still haven’t asked a single one of them to
+      assess a risk. A roulette wheel is considerably better at generating
+      random numbers than I am. I fancy my chances against it at poker.</p>
 
-    <p>Perhaps Taleb meant that, on average, autistic people find it harder to work out
-      what one person thinks another believes. He makes just this distinction between a
-      population average and a universal statement on page 140, when writing about
-      overconfidence. On page 194 he drops it.</p>
+    <p>For a particularly good explanation of the statistical blunder Taleb has
+      committed I refer you to pages 196 and 197 of <cite>The Black Swan</cite>.</p>
 
-    <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/7814307/">1994</a>,
-      Helen Tager-Flusberg and Kate Sullivan gave a shortened second-order belief test to
-      twelve autistic participants who had already passed a simpler test. Most succeeded
-      and could explain their answers. That selection would be fatal to an attempt to
-      estimate the fraction of all autistic people who could do it. For testing a claim
-      that none can, it’s a splendid way to choose your sample.</p>
+    <p>On page 196 he asks you to imagine an ice cube melting on a table. Now run
+      the exercise backwards. Given the puddle, what shape was the ice cube?
+      How do you know there ever was an ice cube?</p>
 
-    <p>For an example outside the laboratory, read <a href="https://www.autismnetworkinternational.org/dont_mourn.html">Jim Sinclair’s
-      1993 address to parents</a>. Sinclair, an autistic writer, considers a parent trying to reach an autistic child, getting no response the parent
-      recognises, and concluding that the child is unreachable. Sinclair reconstructs the
-      parent’s expectations, the experience of having them disappointed, and the inference
-      the parent draws about the child’s experience. Then Sinclair asks the parent to
-      consider how the exchange might have looked from the other end.</p>
+    <p>On page 197 he goes to the trouble of illustrating the difficulty with
+      <em>random number generation</em>. Give a man a handful of numbers produced
+      by a spreadsheet and he’ll have a hell of a time reconstructing the
+      one-line program that generated them.</p>
 
-    <p>How many examples of an autistic person taking somebody else’s perspective do I
-      need? I refer the reader to the opening page of <cite>The Black Swan</cite>.</p>
+    <p>Three pages earlier the generator was a human brain and Taleb had the
+      whole bloody thing figured out.</p>
 
-    <p>On page 54 Taleb explains why a person might solve a social problem easily in real
-      life and struggle with its abstract formulation. On page 196, two pages after telling
-      us how autistic people experience other human beings, he asks us to infer the shape of a
-      vanished ice cube from a puddle. Many different shapes could have produced it.
-      The puddle might never have been an ice cube at all.</p>
+    <h2>The four children</h2>
 
-    <p>How, then, did he get from a child’s silence to the conviction that the child sees
-      a parent as a machine?</p>
+    <p>Back on page 194, Taleb tells us that autistic people cannot put
+      themselves in somebody else’s shoes.</p>
 
-    <h2>The job interview</h2>
+    <blockquote>They see others as inanimate objects, like machines,
+      moved by explicit rules.</blockquote>
 
-    <p>Random House had a second go on May 11, 2010. The
-      <a href="https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/9780812973815/">expanded edition</a> retained the paragraph and added a
-      <a href="https://www.gbv.de/dms/tib-ub-hannover/625936671.pdf#page=9">section on Asperger syndrome</a> to the new essay
-      <cite>On Robustness and Fragility</cite>. In that section Taleb allows that
-      many people with Asperger syndrome find perspective-taking difficult. He goes on
-      to argue that those who object to excluding them from the assessment of risks a
-      model leaves out would themselves balk at hiring a school bus driver with severely
-      impaired vision.</p>
+    <p>In the glossary on page 308 he tells us that autism prevents a person
+      from taking account of the very existence of other minds.</p>
 
-    <p>What evidence does he offer about the professional competence of the people
-      in question? The closest thing to a direct test he can offer is a calculation
-      he and George Martin made in 1998. They compared hedge fund traders who were
-      professors of finance or quantitative economics with traders who weren’t professors.
-      Taleb reports that every professor they tracked bet against extreme events,
-      compared with a third to a half of the others.</p>
+    <p>By a small miracle of typesetting, his definition of <em>epistemic
+      arrogance</em> appears five entries above it on the very same page.</p>
 
-    <p>How many of the traders in either group were autistic? We aren’t told.
-      A university payroll makes a perfectly good list of university employees.
-      As a diagnostic instrument it leaves something to be desired.</p>
+    <p>Before anybody tells me I’m judging a book published in 2007 by
+      the standards of 2026, let’s go back to <em>1985</em>. The following
+      paper appears in the bibliography of Taleb’s second edition.</p>
 
-    <p>Suppose an autistic applicant for a risk job gives you a model, lists the assumptions
-      on which it depends and volunteers three ways it could blow up. A second applicant
-      assures you that the first cannot understand uncertainty. You ask for evidence and
-      are handed the paper on digit generation. Which applicant has just failed a very
-      elementary test of model risk?</p>
+    <p><a href="https://docs.autismresearchcentre.com/papers/1985_BC_etal_ASChildTheoryOfMind.pdf#page=6">Simon Baron-Cohen,
+      Alan Leslie and Uta Frith</a> introduced children to two dolls. Sally puts
+      a marble in a basket and leaves. Anne transfers it to a box. When Sally
+      comes back, where will she look for her marble?</p>
 
-    <h2>Who should have known better?</h2>
+    <p>Every child knew where the marble was. Sixteen of the twenty autistic
+      children got the question about Sally’s belief wrong on both trials.
+      Twenty-three of the twenty-seven typically developing children got it
+      right on both. A whopping group difference.</p>
 
-    <p>Random House, for a start. In January 2006 its Vintage division had issued the
-      <a href="https://www.penguinrandomhouse.com/books/70427/thinking-in-pictures-expanded-edition-by-temple-grandin-with-a-foreword-by-oliver-sacks/">expanded edition of <cite>Thinking in Pictures</cite></a>.
-      In the <a href="https://grandin.com/inc/visual.thinking.html">first chapter</a>, Temple Grandin describes her childhood
-      assumption that everybody thought in pictures. At work she asked people in some
-      detail how they retrieved memories and discovered that their minds worked quite
-      differently from hers. In the 2006 update she corrects herself a second time.
-      She had imagined that most other autistic people thought in pictures too. After
-      talking to hundreds of people and families she changed her mind about that.</p>
+    <p>What happened to the other four autistic children?</p>
 
-    <p>I’d have liked the editor of <cite>The Black Swan</cite> to ask Taleb how Grandin
-      could have made the second correction if his account of her mind were accurate.</p>
+    <p>They got it right. Both times.</p>
 
-    <p>What about <cite>Harvard Business Review</cite>? In <a href="https://microprediction.medium.com/so-long-and-thanks-for-all-the-phish-reflections-of-a-content-creator-b7aa1a2764f6">2023</a>
-      I took a swipe at HBR over this. I owe them a more precise account. Larry Prusak
-      <a href="https://hbr.org/2007/06/the-black-swan-1">wrote about <cite>The Black Swan</cite></a> in June 2007.
-      In September 2008 an HBR editor, Susan Donovan, <a href="https://hbr.org/2008/09/entrepreneur-thorkil-sonne-on-what-you-can-learn-from-employees-with-autism">interviewed
-      Thorkil Sonne</a> about what he had learned employing autistic people.
-      In October 2009 the magazine published <a href="https://hbr.org/2009/10/the-six-mistakes-executives-make-in-risk-management">a risk management article</a>
-      by Taleb, Daniel Goldstein and Mark Spitznagel. In <a href="https://hbr.org/2012/11/nassim-talebs-cure-for-fragili">November 2012</a>,
-      discussing <cite>Antifragile</cite>, Prusak linked to <cite>The Black Swan</cite>
-      and praised the scholarship underpinning Taleb’s ideas.</p>
+    <p>The authors singled them out for further study. Had I been writing
+      a book about the power of a single counterexample to bugger up a
+      universal proposition, I’d have taken a passing interest in them myself.</p>
 
-    <p>HBR went on to select an article on neurodiversity for its
-      <a href="https://store.hbr.org/product/hbr-s-10-must-reads-on-diversity-with-bonus-article-making-differences-matter-a-new-paradigm-for-managing-diversity-by-david-a-thomas-and-robin-j-ely/10275">2019 <cite>Must Reads</cite> on diversity</a> and the three
-      authors’ article for its <a href="https://store.hbr.org/product/hbr-s-10-must-reads-on-managing-risk-with-bonus-article-managing-21st-century-political-risk-by-condoleezza-rice-and-amy-zegart/10351">2020 <cite>Must Reads</cite> on risk</a>.
-      Both articles could be excellent. Publishing one scarcely commits an editor to
-      agreeing with everything its authors have written elsewhere. My question for a
-      magazine read by people who do the hiring is what happens when the two reading
-      lists meet, and the job on offer is in risk management.</p>
+    <p>By <a href="https://pubmed.ncbi.nlm.nih.gov/7814307/">1994</a> Helen Tager-Flusberg and
+      Kate Sullivan had gone a step further. They selected participants
+      who’d already passed a simpler test and asked them to work out
+      what one person thought another person believed. Several of the autistic
+      participants managed that too. Selecting for prior success is a lousy
+      way to estimate how common an ability is. It’s an excellent way to
+      find out whether it exists.</p>
 
-    <p>The <a href="#record">publication record below</a> includes a more pointed example.
-      In 2023 the Society of Actuaries’ magazine described an aspiring actuary with the
-      technical qualifications who was having difficulty getting through interviews
-      because of autism. In 2024 its risk and leadership groups convened a book club to
-      discuss <cite>The Black Swan</cite>. I’d have liked to invite that applicant to lead the
-      discussion of page 194.</p>
+    <p>And what an extraordinary liberty to take with the other sixteen.
+      A child points at a box. You are now in a position to inform the child’s
+      mother that when her son looks at her he sees an inanimate object?</p>
 
-    <p>There’s a reason to go back to that provision in S. 843. Congress gave a person
-      with an autism diagnosis a seat in the room, and specified separately that a parent
-      or guardian should have one. In <a href="https://iacc.hhs.gov/meetings/iacc-meetings/2007/full-committee-meeting/november30/oral_public_comments_113007.pdf#page=8">public comments to the committee
-      in November 2007</a>, Ari Ne’eman welcomed Stephen Shore’s appointment and argued
-      that autistic people still had too little say in setting research priorities.
-      He wanted research on ways to help people communicate, live independently and find
-      work. He also explained why a declaration of war on autism might sound rather
-      different to the people on whose behalf it was being declared.</p>
+    <h2>What your child heard</h2>
 
-    <p>Taleb’s advice to the autistic scientist was to send somebody else to the party.
-      On this occasion I prefer the judgement of the United States Congress.</p>
+    <p>In 1993, in Toronto, an autistic writer named Jim Sinclair gave a
+      <a href="https://www.autreat.com/dont_mourn.html">talk to parents</a> called
+      <cite>Don’t Mourn for Us</cite>. If you follow one link in this essay,
+      make it that one.</p>
 
-    <p class="note">Disclosure. I’m <a href="https://www.fooledbyrandomness.com/smear.html">number four on Taleb’s list</a>
-      of people he regards as conducting smear campaigns against him. He credits me with
-      “savantic attributes”. Readers assessing my impartiality are entitled to that
-      information.</p>
+    <p>Sinclair begins with a considerable act of imagination. Long before you
+      met your child you’d begun a relationship with somebody. You had an idea
+      of the things you’d do together, the confidences you’d exchange,
+      the ways you’d recognise your affection in the affection returned.
+      You’ve discovered that a good deal of this is never going to happen.
+      The grief is real. Sinclair knows whom you’ve lost.</p>
+
+    <p>There’s a difficulty. Somebody else has turned up.</p>
+
+    <p>“Autism is not an appendage,” Sinclair writes. Now imagine that you’re
+      the child and you’ve just heard the person you love most in the world
+      say how desperately they wish you didn’t have autism. Your parent imagines
+      you, much happier, with an affliction removed. You can’t separate autism
+      from being you. What you hear is how desperately your parent wishes
+      they’d had somebody else.</p>
+
+    <p>Consider what Sinclair has just done. Worked out what the parent
+      meant, what the child heard,
+      and what the parent hasn’t understood about what the child heard. Then
+      comes the small matter of telling a roomful of grieving parents something almost
+      unbearably painful about the effect of their own words, while keeping
+      them in the room.</p>
+
+    <p>Fourteen years later a man who sells books on the limits of human
+      knowledge will explain to us that Sinclair is incapable of the elementary
+      mental operations involved.</p>
+
+    <blockquote>We spend our entire lives doing this. And then you tell us that
+      we can’t relate.</blockquote>
+
+    <p>Those are Sinclair’s words. Taleb doubts the capacity of autistic
+      people to imagine what it’s like to be somebody else. He has no
+      trouble whatever imagining what it’s like to be them.</p>
+
+    <h2>Dr. John would like to finish his answer</h2>
+
+    <p>When Taleb wants to know what goes on in the mind of a mathematically
+      inclined person he saves himself the inconvenience of asking one by
+      supplying both sides of the conversation.</p>
+
+    <p>On page 124 he instructs an actuary, Dr. John, to assume that a coin is
+      fair. Having obtained 99 heads in succession, Taleb wants to know the
+      probability of tails on the next toss. Dr. John points out that given
+      fairness and independence it’s a half. Fat Tony smells a rat and puts
+      it at one percent, tops.</p>
+
+    <p>On the strength of this exchange Taleb awards Fat Tony the advantage in
+      every conceivable real-life situation outside academia. In the 2010
+      postscript he trots Dr. John out again as an example of a man deficient
+      in the ability to appreciate that other people know different things.</p>
+
+    <p>I’d have given the actuary another line.</p>
+
+    <blockquote>“And if you’re asking me how much I’d pay for tails on the
+      strength of <em>your word</em> that the coin is fair, Nassim, that’s a
+      rather different question.”</blockquote>
+
+    <p>Give him the most pedestrian Bayesian model imaginable. Tosses independent
+      given an unknown probability of heads. Uniform prior on that probability.
+      After 99 heads, the chance of tails on the next toss is
+      <a href="#arithmetic">1/101</a>. That’s 0.99%. Tony can keep the change.</p>
+
+    <p>Or allow John to be almost pathologically trusting. Let him entertain
+      just two possibilities, a fair coin and a double-headed one, with
+      prior odds of a trillion to one in favour of the fair one. Each head halves those odds. Forty heads will
+      dispose of the trillion. He’s got another fifty-nine to spare.</p>
+
+    <p>The distinction between accepting a premise for the purpose of an
+      argument and accepting it for the purpose of a bet is familiar to
+      anybody who’s ever had to do both. In the first case I’ll assume
+      anything you bloody well please. In the second I’d quite like to
+      see the coin.</p>
+
+    <p>There’s only one assumption in this little morality play that the
+      reader is expected to swallow without question. It’s Taleb’s estimate
+      of the intellectual limitations of Dr. John.</p>
+
+    <h2>A job on the school bus</h2>
+
+    <p>In 2010 Random House published an
+      <a href="https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/9780812973815/">expanded edition</a>.
+      Three years in which to strike out a paragraph. Instead Taleb added an
+      entire section entitled <cite>Asperger and the Ontological Black Swan</cite>.</p>
+
+    <p>In it, the perfectly ordinary observation that two rational people can
+      assign different probabilities to an event becomes a “non-Asperger notion”.
+      Make too much of the distinction between randomness in the world and
+      uncertainty in the mind of the observer and you’ve exhibited
+      “scientific autism”.</p>
+
+    <p>Then, on pages 340–341, we get to the business end of the abuse.
+      Taleb takes a swipe at people who object to discussions of</p>
+
+    <blockquote>Asperger as a condition not compatible with risk-bearing and the
+      analysis of nonexplicit off-model risks</blockquote>
+
+    <p>These same people, he observes, would object to employing a person with
+      severely impaired eyesight to drive a school bus.</p>
+
+    <p><strong>The bus driver, at least, gets an eye test.</strong></p>
+
+    <p>Imagine disqualifying him on the strength of an eye test you’d
+      administered to fourteen other people.</p>
+
+    <p>In the very same passage Taleb tells us about the only direct test
+      he’s seen of the connection between a systematising mind and the
+      tendency to get clobbered by Black Swans.
+      It’s a calculation he and George Martin made in 1998.</p>
+
+    <p>Every professor of finance or quantitative economics from a major
+      university whom they tracked trading for a hedge fund bet against
+      extreme events, he tells us. Only a third to a half of the
+      nonprofessors did so.</p>
+
+    <p>Well, now we’re getting somewhere. We know what the autistic people
+      did with the digits. We know what the professors did with the money.</p>
+
+    <p>How did the autistic people trade? Which of the professors were autistic?</p>
+
+    <p>In my line of work we have a rather fussy preference for measuring
+      both variables on the same people.</p>
+
+    <p>Even the variable he <em>did</em> observe won’t do the job. Suppose
+      you own a factory worth $10 million. You reckon the chance of it
+      burning down this year is one in a thousand. I reckon it’s twice
+      that. Losing the factory would ruin you. I insure a great many
+      factories. We shake hands on a premium of $30,000.</p>
+
+    <p>Now hand our two trading tickets to Taleb. Who bet against the fire?</p>
+
+    <p>I did. The fellow who thought it <em>twice as likely</em>.</p>
+
+    <p>With a trade ticket and a job title you’ve managed to measure
+      neither my forecast nor my propensity to systematise. You haven’t
+      even established whether I’m autistic. And you propose to advise
+      society on the occupational limitations of people with Asperger’s.</p>
+
+    <p>That’s bigotry with a bibliography.</p>
+
+    <h2>My turn</h2>
+
+    <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/16961948/">September 2006</a>,
+      before the first edition appeared, Shannon Johnson and colleagues reported
+      on fifteen adolescents and young adults diagnosed with Asperger’s and
+      fourteen comparison subjects. In the Iowa Gambling Task you find out
+      by playing which of four decks are good for you. The Asperger’s group
+      switched decks more frequently. The researchers found no significant
+      difference in the proportion of choices made from advantageous decks.</p>
+
+    <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/18923049/">2008</a>, between
+      editions, Benedetto De Martino and colleagues did something I particularly
+      like. They offered people a choice between a gamble and a sure thing.
+      You’ve been given £50. You can keep £20 or take the gamble.
+      Now change the wording of the sure thing. You lose £30.</p>
+
+    <p>Same £20. Same gamble. The change of wording increased the frequency
+      with which the controls gambled by
+      <a href="https://pure.mpg.de/pubman/item/item_2615108_4/component/file_2621763/RD_Explaining_2008.pdf#page=3">14.24
+      percentage points</a>. For the autistic participants the figure was 7.66.</p>
+
+    <p>How many autistic people in the analysis? Fourteen.</p>
+
+    <p>Shall I write a bestseller explaining why it would be irresponsible
+      to let a non-autistic person manage your pension? Shall I put quotation
+      marks around your intelligence? Or are we all of a sudden rather keen
+      to discuss the limitations of small laboratory experiments, the distance
+      from a gamble with stated odds to an unforeseen catastrophe, and the
+      injustice of judging an applicant on the average performance of
+      a bunch of strangers?</p>
+
+    <h2>The other John</h2>
+
+    <p>Spare me the suggestion that a publishing house had to wait for
+      neuroscience to catch up with common decency. In January 2006, Random
+      House’s Vintage imprint published an
+      <a href="https://www.penguinrandomhouse.com/books/70427/thinking-in-pictures-expanded-edition-by-temple-grandin-with-a-foreword-by-oliver-sacks/">expanded edition</a>
+      of Temple Grandin’s <cite>Thinking in Pictures</cite>.</p>
+
+    <p>In the <a href="https://grandin.com/inc/visual.thinking.html">first
+      chapter</a>, Grandin describes having thought that everybody thought
+      in pictures. She took to asking people at meetings and at work how they
+      retrieved a memory. To her surprise, they did it quite differently.
+      In the update she corrects a second error. When she wrote the book
+      she’d thought most other autistic people were visual thinkers like her.
+      She’d since talked to hundreds of autistic people and their families.</p>
+
+    <p>Two Random House authors venture a generalisation about the inner
+      lives of autistic people. One goes out and talks to them and publishes
+      a correction. The other adds the school bus.</p>
+
+    <p>Guess which one got a reputation for empirical scepticism.</p>
+
+    <p>I <a href="https://microprediction.medium.com/so-long-and-thanks-for-all-the-phish-reflections-of-a-content-creator-b7aa1a2764f6">singled out
+      <cite>Harvard Business Review</cite> a few years ago</a> and I’m happy to
+      do so again. In <a href="https://hbr.org/2008/09/entrepreneur-thorkil-sonne-on-what-you-can-learn-from-employees-with-autism">2008</a>
+      it interviewed Thorkil Sonne about employing autistic people. In
+      <a href="https://hbr.org/2009/10/the-six-mistakes-executives-make-in-risk-management">2009</a>
+      it invited executives to learn about risk management from Taleb and
+      two colleagues. In <a href="https://hbr.org/2012/11/nassim-talebs-cure-for-fragili">2012</a>
+      Larry Prusak, marvelling at the scholarship behind Taleb’s ideas,
+      likened him to “the illegitimate spawn of David Hume and Rev. Bayes”.</p>
+
+    <p>I’d like a paternity test.</p>
+
+    <p>Then in 2017 Robert Austin and Gary Pisano opened their
+      <a href="https://hbr.org/2017/05/neurodiversity-as-a-competitive-advantage"><cite>Harvard Business Review</cite>
+      article on neurodiversity</a> with two words. “Meet John.”</p>
+
+    <p>By a lovely coincidence this John, a
+      <a href="https://www.shrm.org/topics-tools/news/organizational-employee-development/neurodiversity-competitive-advantage">composite of autistic employees</a>,
+      is a whiz at maths and software. Two master’s degrees with honours.
+      Unemployed for over two years. Couldn’t get through the hiring process
+      at companies that badly needed his skills. Eventually a firm tried a
+      different way of hiring. John turned out to be the most productive
+      employee in his department.</p>
+
+    <p>HBR put the article in its
+      <a href="https://store.hbr.org/product/hbr-s-10-must-reads-on-diversity-with-bonus-article-making-differences-matter-a-new-paradigm-for-managing-diversity-by-david-a-thomas-and-robin-j-ely/10275">2019
+      <cite>Must Reads</cite> on diversity</a>. It put the Taleb, Goldstein
+      and Spitznagel article in its
+      <a href="https://store.hbr.org/product/hbr-s-10-must-reads-on-managing-risk-with-bonus-article-managing-21st-century-political-risk-by-condoleezza-rice-and-amy-zegart/10351">2020
+      <cite>Must Reads</cite> on risk</a>.</p>
+
+    <p>It takes very little editorial courage to tell a human resources
+      department to stop throwing away talent. It takes a little more to ask
+      one of your star contributors what the hell he thinks he’s doing
+      comparing the employment of those same people in his field to
+      endangering a busload of schoolchildren.</p>
+
+    <p>So here’s my question for the editors of <cite>Harvard Business Review</cite>.
+      Your John has finally made it through the interview.</p>
+
+    <p><strong>May he work in risk management?</strong></p>
+
+    <p>In 2023 the Society of Actuaries’
+      magazine <a href="https://www.theactuarymagazine.org/building-a-better-workplace/">described an aspiring actuary</a>
+      who had the exam and technical qualifications for the job.
+      Autism made the interviews difficult. The applicant was struggling
+      to find work.
+      In September 2024 the Society’s risk management and leadership groups
+      <a href="https://www.soa.org/sections/leadership-development/leadership-development-newsletter/2025/may/ss-2025-05-li/">held a book club</a>
+      on <cite>The Black Swan</cite>. The published account commends
+      intellectual humility. Autism gets zero mentions.</p>
+
+    <p>I’d have asked the applicant to chair it.</p>
+
+    <h2>The remark nobody heard</h2>
+
+    <p>It’s the throwaway joke on page 209 that gets me.</p>
+
+    <p>Taleb urges scientists to go to parties. A chance remark
+      might set you off on an entirely new line of research. If you’re
+      autistic, he adds, send your associates.</p>
+
+    <p>It seems to have escaped the world’s foremost authority on the
+      unexpected that the autistic scientist might be the one who
+      <em>makes the remark</em>.</p>
+
+    <p>Let me put that in terms a risk manager will understand. Suppose
+      I tell you we buy a metal from three different suppliers on three
+      different continents. I’m feeling rather pleased with myself about
+      the diversification until somebody at dinner asks me where the
+      three of them get their feedstock. It turns out to be the same
+      bloody mine.</p>
+
+    <p>Now rerun the dinner without that person.</p>
+
+    <p>When the mine floods, I’ll be able to tell you to the penny how
+      much money we lost. I can write a learned account of the unforeseen
+      event. I can give an after-dinner speech about the limits of
+      prediction. How on earth am I going to discover that the most
+      expensive decision I made all year was whom to leave off the
+      invitation list?</p>
+
+    <p>And there’s my answer about the job interview. You can audit every
+      decision made by the risk manager you hired. Where do you go to audit
+      the warnings you’d have received from the one you turned down?</p>
+
+    <p>Taleb devotes chapter 8 of <cite>The Black Swan</cite> to the problem of
+      silent evidence. On page 209 he tells you how to manufacture it.</p>
+
+    <p>Congress, of all institutions, had done rather better 119 days
+      before the book came out.
+      In specifying who would help set federal research priorities, the
+      Combating Autism Act
+      <a href="https://www.govinfo.gov/content/pkg/PLAW-109publ416/pdf/PLAW-109publ416.pdf#page=8">required a seat</a>
+      on the Interagency Autism Coordinating Committee for a parent or
+      guardian. It separately required a seat for an autistic person.</p>
+
+    <p>In November 2007 <a href="https://iacc.hhs.gov/meetings/iacc-meetings/2007/full-committee-meeting/november30/oral_public_comments_113007.pdf#page=8">Ari Ne’eman told that committee</a>
+      what it sounded like to be on the receiving end of a declaration
+      of war on autism. He welcomed the appointment of Stephen Shore
+      and argued for spending research money on communication,
+      employment and independent living. Here was an autistic man
+      advising the United States government on which uncertainties
+      were worth paying to resolve.</p>
+
+    <p>Take every reference to autism out of <cite>The Black Swan</cite>.
+      Which argument about probability falls apart? Which bit of financial
+      advice has to be withdrawn? Which historical event becomes any
+      harder to explain?</p>
+
+    <p>What Taleb loses is an insult.</p>
+
+    <p>I know because he’s tried it on me.</p>
+
+    <p>I was critical of Taleb’s autism-bashing at the time, and of his
+      statistics. I now occupy fourth position on his list of people
+      he accuses of conducting smear campaigns against him.</p>
+
+    <p>He actually <a href="https://www.fooledbyrandomness.com/smear.html">keeps a list</a>.</p>
+
+    <p>Immediately above me is the legendary Philip Tetlock. I regard
+      the proximity as an honor, albeit unintended.</p>
+
+    <p>Here is the opening sentence of my citation.</p>
+
+    <blockquote>Some type of failed quant/mathematician with savantic attributes.</blockquote>
+
+    <p><em>Some type of.</em></p>
+
+    <p>At last, a concession to uncertainty.</p>
   </article>
 
   <aside id="record" aria-labelledby="record-heading">
-    <h2 id="record-heading">What was in print, and when</h2>
-    <p>Page numbers refer to the 2007 US edition of <cite>The Black Swan</cite>
-      (chapter 12, pp. 190–196, chapter 13, p. 209, glossary, p. 308, notes, p. 323,
-      bibliography, p. 357). For the new material see the US second edition,
-      <a href="https://www.gbv.de/dms/tib-ub-hannover/625936671.pdf#page=9">postscript, section IV, pp. 339–341</a>. Section 3 of the
-      <a href="https://www.govinfo.gov/content/pkg/PLAW-109publ416/html/PLAW-109publ416.htm">2006 law</a> added the membership provision at § 399CC(c)(2)(A)
-      of the Public Health Service Act. Congress had already addressed autism in
-      <a href="https://www.govinfo.gov/content/pkg/PLAW-106publ310/html/PLAW-106publ310.htm">Title I of the Children’s Health Act of 2000</a>.</p>
+    <h2 id="record-heading">Notes for anyone checking my working</h2>
+    <p><strong>The book.</strong> I’ve used the US hardcover of <cite>The Black Swan</cite>
+      (Random House, 2007, ISBN 9781400063512). See chapter 8 on silent evidence,
+      pp. 124–125 for the coin, p. 194 for the claims about autism, pp. 196–197
+      for the puddle and the spreadsheet, p. 209 for the party and p. 308 for
+      the glossary. The note on p. 323 points to Williams et al. (2002), listed
+      on p. 357. The material added in 2010 is in the US paperback
+      (ISBN 9780812973815), postscript, section IV, pp. 339–346. The passage
+      on the professors and the school bus is under <cite>Asperger Probability</cite>,
+      pp. 340–341. Here is the <a href="https://www.gbv.de/dms/tib-ub-hannover/625936671.pdf#page=9">table of contents</a>
+      for locating the section in the 2010 edition.</p>
 
-    <p>For a later experiment in which participants actually had to learn a probabilistic
-      pattern, see <a href="https://pubmed.ncbi.nlm.nih.gov/37481676/">Pesthy and colleagues (2023)</a>. The 22 autistic
-      adults and 20 controls performed comparably on that task. It would take some cheek
-      to generalise from this to every kind of reasoning about uncertainty.</p>
+    <p id="arithmetic"><strong>The arithmetic.</strong> I supplied Dr. John’s
+      rejoinder. For a probability of heads <var>p</var>, the likelihood of
+      99 heads is <var>p</var><sup>99</sup>. With a uniform prior the posterior
+      density is 100<var>p</var><sup>99</sup>. The mean of <var>p</var> is
+      100/101, leaving 1/101 for tails. In the two-coin example the posterior
+      odds in favour of the fair coin are 10<sup>12</sup>/2<sup>99</sup> to one.
+      Same run of heads. Different assumptions about what’s in play.</p>
 
-    <p>These are dated examples of what readers could find under the same institutional
-      name. A review, a recommendation and a faculty appointment are different things.
-      The record can tell us what an editor could have checked. It cannot tell us who
-      read page 194 or what anyone said in a private meeting.</p>
+    <p><strong>The experiments.</strong> Compare the
+      <a href="https://pubmed.ncbi.nlm.nih.gov/11916332/">2002 abstract</a> with
+      <a href="https://pubmed.ncbi.nlm.nih.gov/16522711/">Rinehart and colleagues (2006)</a>,
+      who distinguished repeating a single number from repeating a pattern.
+      In a later <a href="https://pubmed.ncbi.nlm.nih.gov/37481676/">probabilistic learning experiment</a>,
+      Pesthy and colleagues (2023) found comparable performance in 22 autistic
+      adults and 20 controls. The two gambling studies discussed above were
+      available to the editors of the second edition.</p>
 
-    <h2>Publishers and editors</h2>
+    <p><strong>The anniversary.</strong> The membership requirements appear in
+      <a href="https://www.govinfo.gov/content/pkg/PLAW-109publ416/html/PLAW-109publ416.htm">section 3 of the 2006 Act</a>,
+      at § 399CC(c)(2)(A) and (B) of the Public Health Service Act. Congress
+      had already addressed autism in <a href="https://www.govinfo.gov/content/pkg/PLAW-106publ310/html/PLAW-106publ310.htm">Title I of the
+      Children’s Health Act of 2000</a>.</p>
+
+    <details>
+      <summary><h3>Institutional record and sources, 1993–2026</h3></summary>
+    <p>What could an editor, reviewer or lecturer have known at the time?
+      Here are some of the places I looked. In each case I’ve paired
+      the treatment of Taleb with work on autism published, sponsored
+      or circulated by the same institution.</p>
+
+    <h4>Publishers and editors</h4>
     <dl>
       <dt>Random House in the US and Penguin in Britain</dt>
       <dd>Alongside the Grandin book, compare Random House’s
@@ -244,10 +567,16 @@
         aside to autistic scientists in that very discussion.</dd>
 
       <dt>Harvard Business Review</dt>
-      <dd>To the items linked above add Ludmila Praslova on
+      <dd>Larry Prusak <a href="https://hbr.org/2007/06/the-black-swan-1">wrote about the book</a> in June 2007.
+        Susan Donovan <a href="https://hbr.org/2008/09/entrepreneur-thorkil-sonne-on-what-you-can-learn-from-employees-with-autism">interviewed Thorkil Sonne</a> about employing
+        autistic people in September 2008. HBR published the
+        <a href="https://hbr.org/2009/10/the-six-mistakes-executives-make-in-risk-management">article by Taleb, Daniel Goldstein and Mark Spitznagel</a>
+        in October 2009. Discussing <cite>Antifragile</cite> in <a href="https://hbr.org/2012/11/nassim-talebs-cure-for-fragili">2012</a>,
+        Prusak linked to <cite>The Black Swan</cite> and praised the scholarship
+        behind Taleb’s ideas. HBR later published Ludmila Praslova on
         <a href="https://hbr.org/2021/12/autism-doesnt-hold-people-back-at-work-discrimination-does">discrimination at work</a> in 2021 and
         <a href="https://hbr.org/2023/05/when-great-minds-dont-think-alike">Grandin’s own account</a> of different kinds of thinking
-        in 2023. Neither later article establishes what the editors knew in 2007.</dd>
+        in 2023.</dd>
 
       <dt>The New Yorker</dt>
       <dd>In his <a href="https://www.newyorker.com/magazine/1993/12/27/anthropologist-mars">1993 profile of Grandin</a>, Oliver Sacks described
@@ -256,7 +585,7 @@
         Surowiecki introduced Taleb’s book as one of the most important of the decade.</dd>
     </dl>
 
-    <h2>Risk, employment and professional education</h2>
+    <h4>Risk, employment and professional education</h4>
     <dl>
       <dt>World Economic Forum</dt>
       <dd>On April 17, 2015 the Forum ran <a href="https://www.weforum.org/stories/all/why-employing-autistic-people-makes-good-business-sense">a piece cautioning
@@ -276,7 +605,7 @@
       <dd>The <a href="https://www.theactuarymagazine.org/building-a-better-workplace/">April 2023 workplace article</a> describes the applicant’s
         experience. Emily Li and Sydney Wozniczka’s <a href="https://www.soa.org/sections/leadership-development/leadership-development-newsletter/2025/may/ss-2025-05-li/">May 2025 account</a>
         of the September 2024 book club discusses uncertainty without mentioning autism.
-        The published account leaves open what participants said.</dd>
+       </dd>
 
       <dt>Lexipol</dt>
       <dd>Here the author is the same. In <a href="https://www.lexipol.com/resources/todays-tips/autism-and-police-interactions/">2021</a> Gordon Graham
@@ -285,9 +614,7 @@
         to people interested in risk management.</dd>
     </dl>
 
-    <h2>Universities</h2>
-    <p>These pairs show where expertise was available. A university’s researchers have
-      little control over the invitations issued by a different department.</p>
+    <h4>Universities</h4>
     <dl>
       <dt>Oxford and NYU, 2008</dt>
       <dd>Oxford’s 21st Century School advertised <a href="https://www.oxfordmartin.ox.ac.uk/events/public-lecture-the-black-swan-by-nassim-nicholas-taleb">a March lecture on
@@ -310,11 +637,28 @@
       <dt>Sciences Po, 2018 and 2026</dt>
       <dd>The school’s <a href="https://www.sciencespo.fr/enseignants/sites/sciencespo.fr.enseignants/files/guide-pedagogique-handicap-invisible-eng.pdf#page=3">2018 teaching guide</a> addressed support for
         autistic students. A <a href="https://syllabus.sciencespo.fr/cours/202520/277207.html">spring 2026 risk analysis syllabus</a>
-        recommended the 2007 edition as optional reading. A syllabus alone tells us
-        nothing about how a book was taught.</dd>
+        recommended the 2007 edition as optional reading.</dd>
     </dl>
-    <p><a href="../#selected-essays">← Selected essays</a></p>
+    </details>
+    <p class="return"><a href="../#selected-essays">← Selected essays</a></p>
   </aside>
 </main>
+<script>
+  // Restore the reader’s choice after printing the source record.
+  (() => {
+    const record = document.querySelector('#record details');
+    let restoreClosed = false;
+    window.addEventListener('beforeprint', () => {
+      if (!record.open) {
+        restoreClosed = true;
+        record.open = true;
+      }
+    });
+    window.addEventListener('afterprint', () => {
+      if (restoreClosed) record.open = false;
+      restoreClosed = false;
+    });
+  })();
+</script>
 </body>
 </html>
